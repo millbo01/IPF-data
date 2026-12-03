@@ -1,0 +1,61 @@
+{
+  "snapshot_utc": "2026-12-03T20:00:18.912775+00:00",
+  "snapshot_date": "2026-12-03",
+  "purpose": "Prospective public-data archive for VIX ETP mechanical-flow research",
+  "collector_version": 3,
+  "proshares": {
+    "products": [
+      {
+        "ticker": "UVXY",
+        "provider": "ProShares",
+        "holdings_date": "12/02/2026",
+        "net_assets": 134493436.0,
+        "nav": 13.11,
+        "source": "https://www.proshares.com/our-etfs/strategic/uvxy",
+        "holdings_rows": 4
+      },
+      {
+        "ticker": "SVXY",
+        "provider": "ProShares",
+        "holdings_date": "12/02/2026",
+        "net_assets": 268672248.0,
+        "nav": 1.16,
+        "source": "https://www.proshares.com/our-etfs/strategic/svxy",
+        "holdings_rows": 4
+      }
+    ],
+    "product_errors": [
+      "VIXY: HTTPError: 500 Server Error: Internal Server Error for url: https://www.proshares.com/error?aspxerrorpath=/our-etfs/strategic/vixy"
+    ],
+    "holdings_rows": 8
+  },
+  "volatilityshares": {
+    "products": [
+      {
+        "ticker": "UVIX",
+        "provider": "Volatility Shares",
+        "holdings_date": "12/03/2026",
+        "net_assets": 75889845.03,
+        "nav": 34.11,
+        "shares_outstanding": 2224843.0,
+        "source": "https://www.volatilityshares.com/uvix/",
+        "holdings_rows": 6,
+        "holdings_source": "https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix"
+      },
+      {
+        "ticker": "SVIX",
+        "provider": "Volatility Shares",
+        "holdings_date": "12/03/2026",
+        "net_assets": 497629967.88,
+        "nav": 20.8,
+        "shares_outstanding": 23920000.0,
+        "source": "https://www.volatilityshares.com/svix/",
+        "holdings_rows": 7,
+        "holdings_source": "https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix"
+      }
+    ],
+    "product_errors": [],
+    "holdings_rows": 13
+  },
+  "errors": []
+}
