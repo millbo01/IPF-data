@@ -1,0 +1,4 @@
+ticker,provider,holdings_date,net_assets,nav,source,holdings_rows
+UVXY,ProShares,12/03/2026,137581652.0,13.11,https://www.proshares.com/our-etfs/strategic/uvxy,4
+VIXY,ProShares,12/03/2026,90243101.0,9.4,https://www.proshares.com/our-etfs/strategic/vixy,4
+SVXY,ProShares,12/03/2026,268417998.0,1.16,https://www.proshares.com/our-etfs/strategic/svxy,4
