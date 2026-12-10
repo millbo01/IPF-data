@@ -1,0 +1,14 @@
+provider,ticker,2x Long VIX Futures ETF,Unnamed: 1,Unnamed: 2,source_url,source_holdings_date,-1x Short VIX Futures ETF
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/10/2026,
+Volatility Shares,UVIX,Description,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/10/2026,
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/10/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Jan27,"7,120","148,665,600.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/10/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Dec26,"1,899","39,176,370.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/10/2026,
+Volatility Shares,UVIX,Cash & Other,"93,857,509","93,857,508.85",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/10/2026,
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/10/2026,
+Volatility Shares,SVIX,,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/10/2026,Description
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/10/2026,
+Volatility Shares,SVIX,,"12,000","720,000.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/10/2026,VIX US 01/20/27 C40
+Volatility Shares,SVIX,,"-13,258","-276,827,040.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/10/2026,CBOE VIX FUTURE   Jan27
+Volatility Shares,SVIX,,"-3,535","-72,927,050.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/10/2026,CBOE VIX FUTURE   Dec26
+Volatility Shares,SVIX,,"348,814,718","348,814,718.17",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/10/2026,Cash & Other
