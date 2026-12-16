@@ -1,0 +1,10 @@
+provider,ticker,Weight,Ticker,Description,Exposure Value (Notional + GL),Market Value,Shares/Contracts,SEDOL Number,source_url,source_holdings_date
+ProShares,UVXY,150.02%,--,CBOE VIX FUTURE JAN27,255894398,--,10775,--,https://www.proshares.com/our-etfs/strategic/uvxy,12/15/2026
+ProShares,UVXY,--,IQMM,PROSHARES GENIUS MONEY MARKET ETF,53031800,--,530000,BTGTPK8,https://www.proshares.com/our-etfs/strategic/uvxy,12/15/2026
+ProShares,UVXY,--,--,NET OTHER ASSETS / CASH,--,"$170,572,764.90",170572765,--,https://www.proshares.com/our-etfs/strategic/uvxy,12/15/2026
+ProShares,VIXY,100.02%,--,CBOE VIX FUTURE JAN27,128719038,--,5420,--,https://www.proshares.com/our-etfs/strategic/vixy,12/15/2026
+ProShares,VIXY,--,IQMM,PROSHARES GENIUS MONEY MARKET ETF,40024000,--,400000,BTGTPK8,https://www.proshares.com/our-etfs/strategic/vixy,12/15/2026
+ProShares,VIXY,--,--,NET OTHER ASSETS / CASH,--,"$128,687,306.74",128687307,--,https://www.proshares.com/our-etfs/strategic/vixy,12/15/2026
+ProShares,SVXY,-50.01%,--,CBOE VIX FUTURE JAN27,-122663069,--,-5165,--,https://www.proshares.com/our-etfs/strategic/svxy,12/15/2026
+ProShares,SVXY,--,IQMM,PROSHARES GENIUS MONEY MARKET ETF,70042000,--,700000,BTGTPK8,https://www.proshares.com/our-etfs/strategic/svxy,12/15/2026
+ProShares,SVXY,--,--,NET OTHER ASSETS / CASH,--,"$245,286,994.68",245286995,--,https://www.proshares.com/our-etfs/strategic/svxy,12/15/2026
