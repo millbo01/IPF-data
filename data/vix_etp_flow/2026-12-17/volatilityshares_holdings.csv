@@ -1,0 +1,14 @@
+provider,ticker,2x Long VIX Futures ETF,Unnamed: 1,Unnamed: 2,source_url,source_holdings_date,-1x Short VIX Futures ETF
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/17/2026,
+Volatility Shares,UVIX,Description,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/17/2026,
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/17/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Jan27,"8,121","184,833,960.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/17/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Feb27,387,"8,854,560.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/17/2026,
+Volatility Shares,UVIX,Cash & Other,"96,827,576","96,827,575.93",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/17/2026,
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/17/2026,
+Volatility Shares,SVIX,,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/17/2026,Description
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/17/2026,
+Volatility Shares,SVIX,,"12,000","744,000.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/17/2026,VIX US 01/20/27 C40
+Volatility Shares,SVIX,,"-14,692","-334,389,920.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/17/2026,CBOE VIX FUTURE   Jan27
+Volatility Shares,SVIX,,-700,"-16,016,000.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/17/2026,CBOE VIX FUTURE   Feb27
+Volatility Shares,SVIX,,"349,653,543","349,653,543.21",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/17/2026,Cash & Other
