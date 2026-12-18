@@ -1,0 +1,14 @@
+provider,ticker,2x Long VIX Futures ETF,Unnamed: 1,Unnamed: 2,source_url,source_holdings_date,-1x Short VIX Futures ETF
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/18/2026,
+Volatility Shares,UVIX,Description,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/18/2026,
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/18/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Jan27,"8,143","169,211,540.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/18/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Feb27,814,"17,354,480.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/18/2026,
+Volatility Shares,UVIX,Cash & Other,"93,286,439","93,286,439.01",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/18/2026,
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/18/2026,
+Volatility Shares,SVIX,,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/18/2026,Description
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/18/2026,
+Volatility Shares,SVIX,,"12,000","492,000.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/18/2026,VIX US 01/20/27 C40
+Volatility Shares,SVIX,,"-17,023","-353,737,940.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/18/2026,CBOE VIX FUTURE   Jan27
+Volatility Shares,SVIX,,"-1,702","-36,286,640.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/18/2026,CBOE VIX FUTURE   Feb27
+Volatility Shares,SVIX,,"389,469,555","389,469,554.94",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/18/2026,Cash & Other
