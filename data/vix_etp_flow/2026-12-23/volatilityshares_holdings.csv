@@ -1,0 +1,14 @@
+provider,ticker,2x Long VIX Futures ETF,Unnamed: 1,Unnamed: 2,source_url,source_holdings_date,-1x Short VIX Futures ETF
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/23/2026,
+Volatility Shares,UVIX,Description,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/23/2026,
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/23/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Jan27,"9,463","183,960,720.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/23/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Feb27,"2,783","56,355,750.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/23/2026,
+Volatility Shares,UVIX,Cash & Other,"120,138,320","120,138,319.67",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/23/2026,
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/23/2026,
+Volatility Shares,SVIX,,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/23/2026,Description
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/23/2026,
+Volatility Shares,SVIX,,"12,000","300,000.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/23/2026,VIX US 01/20/27 C40
+Volatility Shares,SVIX,,"-15,060","-292,766,400.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/23/2026,CBOE VIX FUTURE   Jan27
+Volatility Shares,SVIX,,"-4,429","-89,687,250.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/23/2026,CBOE VIX FUTURE   Feb27
+Volatility Shares,SVIX,,"382,097,707","382,097,706.96",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/23/2026,Cash & Other
