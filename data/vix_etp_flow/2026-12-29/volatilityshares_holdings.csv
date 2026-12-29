@@ -1,0 +1,14 @@
+provider,ticker,2x Long VIX Futures ETF,Unnamed: 1,Unnamed: 2,source_url,source_holdings_date,-1x Short VIX Futures ETF
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/29/2026,
+Volatility Shares,UVIX,Description,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/29/2026,
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/29/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Jan27,"10,403","186,005,640.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/29/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Feb27,"5,945","112,301,050.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/29/2026,
+Volatility Shares,UVIX,Cash & Other,"149,115,596","149,115,596.19",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/29/2026,
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/29/2026,
+Volatility Shares,SVIX,,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/29/2026,Description
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/29/2026,
+Volatility Shares,SVIX,,"12,000","156,000.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/29/2026,VIX US 01/20/27 C40
+Volatility Shares,SVIX,,"-11,993","-214,434,840.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/29/2026,CBOE VIX FUTURE   Jan27
+Volatility Shares,SVIX,,"-6,853","-129,453,170.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/29/2026,CBOE VIX FUTURE   Feb27
+Volatility Shares,SVIX,,"343,716,566","343,716,565.89",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/29/2026,Cash & Other
