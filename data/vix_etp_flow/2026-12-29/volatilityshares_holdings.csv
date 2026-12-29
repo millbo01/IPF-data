@@ -1,0 +1,14 @@
+provider,ticker,2x Long VIX Futures ETF,Unnamed: 1,Unnamed: 2,source_url,source_holdings_date,-1x Short VIX Futures ETF
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/30/2026,
+Volatility Shares,UVIX,Description,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/30/2026,
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/30/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Jan27,"9,778","176,199,560.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/30/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Feb27,"6,769","128,746,380.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/30/2026,
+Volatility Shares,UVIX,Cash & Other,"152,435,719","152,435,719.32",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/30/2026,
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/30/2026,
+Volatility Shares,SVIX,,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/30/2026,Description
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/30/2026,
+Volatility Shares,SVIX,,"12,000","132,000.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/30/2026,VIX US 01/20/27 C40
+Volatility Shares,SVIX,,"-10,629","-191,534,580.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/30/2026,CBOE VIX FUTURE   Jan27
+Volatility Shares,SVIX,,"-7,359","-139,968,180.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/30/2026,CBOE VIX FUTURE   Feb27
+Volatility Shares,SVIX,,"331,329,721","331,329,720.59",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/30/2026,Cash & Other
