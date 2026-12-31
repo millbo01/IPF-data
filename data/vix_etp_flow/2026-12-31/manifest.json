@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-31T00:08:08.194868+00:00",
+  "snapshot_utc": "2026-12-31T23:55:29.946461+00:00",
   "snapshot_date": "2026-12-31",
   "purpose": "Prospective public-data archive for VIX ETP mechanical-flow research",
   "collector_version": 3,
@@ -8,7 +8,7 @@
       {
         "ticker": "UVXY",
         "provider": "ProShares",
-        "holdings_date": "12/29/2026",
+        "holdings_date": "12/30/2026",
         "net_assets": 204009159.0,
         "nav": 7.05,
         "source": "https://www.proshares.com/our-etfs/strategic/uvxy",
@@ -17,7 +17,7 @@
       {
         "ticker": "VIXY",
         "provider": "ProShares",
-        "holdings_date": "12/29/2026",
+        "holdings_date": "12/30/2026",
         "net_assets": 119325935.0,
         "nav": 9.62,
         "source": "https://www.proshares.com/our-etfs/strategic/vixy",
@@ -26,7 +26,7 @@
       {
         "ticker": "SVXY",
         "provider": "ProShares",
-        "holdings_date": "12/29/2026",
+        "holdings_date": "12/30/2026",
         "net_assets": 265206302.0,
         "nav": 1.16,
         "source": "https://www.proshares.com/our-etfs/strategic/svxy",
@@ -41,10 +41,10 @@
       {
         "ticker": "UVIX",
         "provider": "Volatility Shares",
-        "holdings_date": "12/31/2026",
-        "net_assets": 151348623.26,
-        "nav": 28.26,
-        "shares_outstanding": 5354843.0,
+        "holdings_date": "01/04/2027",
+        "net_assets": 158110627.22,
+        "nav": 29.31,
+        "shares_outstanding": 5394843.0,
         "source": "https://www.volatilityshares.com/uvix/",
         "holdings_rows": 6,
         "holdings_source": "https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix"
@@ -52,10 +52,10 @@
       {
         "ticker": "SVIX",
         "provider": "Volatility Shares",
-        "holdings_date": "12/31/2026",
-        "net_assets": 341273154.84,
-        "nav": 21.25,
-        "shares_outstanding": 16060000.0,
+        "holdings_date": "01/04/2027",
+        "net_assets": 325324241.48,
+        "nav": 20.85,
+        "shares_outstanding": 15600000.0,
         "source": "https://www.volatilityshares.com/svix/",
         "holdings_rows": 7,
         "holdings_source": "https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix"
