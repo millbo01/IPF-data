@@ -1,0 +1,14 @@
+provider,ticker,2x Long VIX Futures ETF,Unnamed: 1,Unnamed: 2,source_url,source_holdings_date,-1x Short VIX Futures ETF
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/31/2026,
+Volatility Shares,UVIX,Description,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/31/2026,
+Volatility Shares,UVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/31/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Jan27,"9,441","173,903,220.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/31/2026,
+Volatility Shares,UVIX,CBOE VIX FUTURE   Feb27,"7,868","151,695,040.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/31/2026,
+Volatility Shares,UVIX,Cash & Other,"162,770,364","162,770,363.57",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix,12/31/2026,
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/31/2026,
+Volatility Shares,SVIX,,Shares/Contracts,Market Value/Notional,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/31/2026,Description
+Volatility Shares,SVIX,,,,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/31/2026,
+Volatility Shares,SVIX,,"12,000","960,000.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/31/2026,VIX US 02/17/27 C31
+Volatility Shares,SVIX,,"-8,883","-163,624,860.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/31/2026,CBOE VIX FUTURE   Jan27
+Volatility Shares,SVIX,,"-7,402","-142,710,560.00",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/31/2026,CBOE VIX FUTURE   Feb27
+Volatility Shares,SVIX,,"305,281,809","305,281,808.76",https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix,12/31/2026,Cash & Other

@@ -1,0 +1,13 @@
+provider,ticker,Weight,Ticker,Description,Exposure Value (Notional + GL),Market Value,Shares/Contracts,SEDOL Number,source_url,source_holdings_date
+ProShares,UVXY,80.12%,--,CBOE VIX FUTURE JAN27,164749264,--,8931,--,https://www.proshares.com/our-etfs/strategic/uvxy,12/30/2026
+ProShares,UVXY,69.86%,--,CBOE VIX FUTURE FEB27,143655110,--,7443,--,https://www.proshares.com/our-etfs/strategic/uvxy,12/30/2026
+ProShares,UVXY,--,IQMM,PROSHARES GENIUS MONEY MARKET ETF,41028700,--,410000,BTGTPK8,https://www.proshares.com/our-etfs/strategic/uvxy,12/30/2026
+ProShares,UVXY,--,--,NET OTHER ASSETS / CASH,--,"$205,631,233.34",205631233,--,https://www.proshares.com/our-etfs/strategic/uvxy,12/30/2026
+ProShares,VIXY,53.36%,--,CBOE VIX FUTURE JAN27,64601044,--,3502,--,https://www.proshares.com/our-etfs/strategic/vixy,12/30/2026
+ProShares,VIXY,46.58%,--,CBOE VIX FUTURE FEB27,56396645,--,2922,--,https://www.proshares.com/our-etfs/strategic/vixy,12/30/2026
+ProShares,VIXY,--,IQMM,PROSHARES GENIUS MONEY MARKET ETF,30021000,--,300000,BTGTPK8,https://www.proshares.com/our-etfs/strategic/vixy,12/30/2026
+ProShares,VIXY,--,--,NET OTHER ASSETS / CASH,--,"$121,066,007.51",121066008,--,https://www.proshares.com/our-etfs/strategic/vixy,12/30/2026
+ProShares,SVXY,-26.76%,--,CBOE VIX FUTURE JAN27,-70983671,--,-3848,--,https://www.proshares.com/our-etfs/strategic/svxy,12/30/2026
+ProShares,SVXY,-23.32%,--,CBOE VIX FUTURE FEB27,-61858744,--,-3205,--,https://www.proshares.com/our-etfs/strategic/svxy,12/30/2026
+ProShares,SVXY,--,IQMM,PROSHARES GENIUS MONEY MARKET ETF,70049000,--,700000,BTGTPK8,https://www.proshares.com/our-etfs/strategic/svxy,12/30/2026
+ProShares,SVXY,--,--,NET OTHER ASSETS / CASH,--,"$265,212,736.60",265212737,--,https://www.proshares.com/our-etfs/strategic/svxy,12/30/2026
