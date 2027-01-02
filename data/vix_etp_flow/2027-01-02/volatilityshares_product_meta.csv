@@ -1,0 +1,3 @@
+ticker,provider,holdings_date,net_assets,nav,shares_outstanding,source,holdings_rows,holdings_source
+UVIX,Volatility Shares,01/04/2027,172721205.41,31.09,5554843.0,https://www.volatilityshares.com/uvix/,6,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=uvix
+SVIX,Volatility Shares,01/04/2027,296929480.68,20.21,14690000.0,https://www.volatilityshares.com/svix/,7,https://www.volatilityshares.com/download-holdings-usbanks-1933.php?fund=svix
